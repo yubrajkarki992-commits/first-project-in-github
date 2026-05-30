@@ -1,0 +1,83 @@
+*{
+ margin: 0;
+ padding: 0;
+}
+
+
+.sky{
+    height: 100vh;
+    width: 100%;
+    background-image: url(sky.jpg);
+    background-repeat: no-repeat;
+  position: absolute;
+}
+
+.tree{
+    background-image: url(tree.jpg);
+    height: 100vh;
+    width: 136vw;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute; 
+    animation: shake .16s infinite;
+
+}
+.track{
+  background-image: url(road.jpg);
+  height: 50vh;
+  width: 600vw;
+  
+  position: absolute;
+  top: 100vh;
+  background-repeat: repeat-x;
+  animation: carline linear .16s infinite;
+}
+.car{
+  background-image: url(car_body.png);
+  width: 324px;
+  height: 102px;
+  background-size: cover;
+  position: absolute;
+  top: 87vh;
+  left:251px
+}
+.wheel1 img{
+  
+  position: relative;
+  width:68px;
+  top: 34px;
+  left: 43px;
+  animation: wheelrotation linear .6s infinite;
+  
+}
+
+.wheel2 img{
+  position: relative;
+  width: 67px;
+  top: -35px;
+  left: 221px;
+  animation: wheelrotation linear .6s infinite;
+}
+@keyframes wheelrotation
+{
+  100%{
+    transform: rotate(360deg);
+  }
+}
+@keyframes carline
+{
+  100%{
+    transform: translateX(-500vw);
+  }
+}
+@keyframes shake
+{
+  0%{
+    transform: translateX(-50px);
+  }
+  50%{
+    transform: translateX(-100px);
+  }100%{
+    transform: translateX(-200px);
+  }
+}
